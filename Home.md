@@ -15,9 +15,6 @@ An ISO will be uploaded as soon as the development gets to a stable point
 ### Who is currently working on this
 Currently it is just me - Harry Thompson
 
-### I have a really good idea?
-Then send it to me
-
 ### Sounds groovy, I would like to help out
 Then help! You can do this by mainly by contributing to the source code - Please refer to /Documentation/Contributing
 
