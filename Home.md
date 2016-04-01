@@ -16,7 +16,7 @@ An ISO will be uploaded as soon as the development gets to a stable point
 Currently it is just me - Harry Thompson
 
 ### Sounds groovy, I would like to help out
-Then help! You can do this by mainly by contributing to the source code - Please refer to /Documentation/Contributing
+Then help! You can do this by mainly by contributing to the source code - Please refer to the CONTRIBUTING.md file
 
 ### What language is it mainly written in
 C & assembly
