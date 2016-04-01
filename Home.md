@@ -9,3 +9,6 @@ The point is as previously stated to rethink whether Unix & POSIX are the best w
 ### When will it be released
 ?
 
+#### Sounds groovy, I would like to help
+Then help! You can do this by mainly by contributing to the source code 
+
