@@ -9,6 +9,13 @@ The point is as previously stated to rethink whether Unix & POSIX are the best w
 ### When will it be released
 ?
 
-#### Sounds groovy, I would like to help
+#### Sounds groovy, I would like to help out
 Then help! You can do this by mainly by contributing to the source code 
+
+##### What language is it mainly written in
+C & assembly
+
+###### What licence is it released under
+The GPL V2 licence 
+
 
