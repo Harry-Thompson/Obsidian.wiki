@@ -6,16 +6,16 @@ This Operating System (name coming soon) is a new project started in an attempt 
 ## So What's the point?
 The point is as previously stated to rethink whether Unix & POSIX are the best way of creating an operating system.
 
-### When will it be released
+## When will it be released
 ?
 
-#### Sounds groovy, I would like to help out
+##Sounds groovy, I would like to help out
 Then help! You can do this by mainly by contributing to the source code 
 
-##### What language is it mainly written in
+## What language is it mainly written in
 C & assembly
 
-### ###### What licence is it released under
+## What licence is it released under
 The GPL V2 licence 
 
 
