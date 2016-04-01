@@ -12,6 +12,9 @@ An ISO will be uploaded as soon as the development gets to a stable point
 ### When will it be released
 ?
 
+### Who is currently working on this
+Currently it is just me - Harry Thompson
+
 ### Sounds groovy, I would like to help out
 Then help! You can do this by mainly by contributing to the source code 
 
