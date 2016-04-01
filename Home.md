@@ -6,6 +6,9 @@ This Operating System (name coming soon) is a new project started in an attempt 
 ## So What's the point?
 The point is as previously stated to rethink whether Unix & POSIX are the best way of creating an operating system.
 
+## Where can I get it?
+An ISO will be uploaded as soon as the development gets to a stable point
+
 ## When will it be released
 ?
 
