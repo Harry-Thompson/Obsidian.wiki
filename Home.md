@@ -21,4 +21,5 @@ C & assembly
 ## What licence is it released under
 The GPL V2 licence 
 
-
+## What CPU Architecture will it run under?
+At first only x86_64
