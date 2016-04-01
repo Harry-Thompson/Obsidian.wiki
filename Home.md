@@ -15,7 +15,7 @@ Then help! You can do this by mainly by contributing to the source code
 ##### What language is it mainly written in
 C & assembly
 
-###### What licence is it released under
+### ###### What licence is it released under
 The GPL V2 licence 
 
 
