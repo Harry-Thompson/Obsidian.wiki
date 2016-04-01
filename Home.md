@@ -1,0 +1,11 @@
+Welcome to the NON-Unix-like-Operating-System wiki!
+
+# What is this Operating System?
+This Operating System (name coming soon) is a new project started in an attempt to rethink the ways in which an operating system should work. So it will not be Unix-like & will not be POSIX compatible, so porting applications to it will be nigh on impossible.
+
+## So What's the point?
+The point is as previously stated to rethink whether Unix & POSIX are the best way of creating an operating system.
+
+### When will it be released
+?
+
